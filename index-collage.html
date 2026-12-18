@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ayushi Srivastava | Aspiring Data Analyst</title>
+<meta name="description" content="Ayushi Srivastava is an aspiring Data Analyst and Python & AI/ML enthusiast building practical projects to solve real-world problems through data.">
+<!-- Inline SVG favicon: blue-to-purple "A" -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%233B82F6'/%3E%3Cstop offset='1' stop-color='%238B5CF6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%230B1120'/%3E%3Ctext x='32' y='47' font-family='Arial,sans-serif' font-size='42' font-weight='800' text-anchor='middle' fill='url(%23g)'%3EA%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* ===== Tokens (your palette; light page, navy sections) ===== */
+:root{--navy:#0B1120;--slate:#111827;--blue:#3B82F6;--purple:#8B5CF6;--off:#F9FAFB;--grey:#9CA3AF;
+--ink-muted:#4B5563; /* darker grey so text passes AA on the light page */
+--line:1px solid rgba(11,17,32,.1);--line-d:1px solid rgba(255,255,255,.08);
+--font:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;--pad:24px}
+@media(min-width:768px){:root{--pad:48px}}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--off);color:var(--navy);font:17px/1.6 var(--font);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4,p,ul{margin:0}ul{padding:0;list-style:none}a{color:inherit;text-decoration:none}
+.wrap{max-width:1200px;margin:0 auto;padding:0 var(--pad)}
+section{padding:64px 0}@media(min-width:900px){section{padding:120px 0}}
+h2{font-size:clamp(32px,5vw,56px);font-weight:800;letter-spacing:-.04em;line-height:1.05}
+.dark{background:var(--navy);color:var(--off)}.dark .mut{color:var(--grey)}.mut{color:var(--ink-muted)}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:8px}
+.skip{position:absolute;left:16px;top:-60px;background:var(--navy);color:#fff;padding:8px 16px;border-radius:99px;z-index:99}.skip:focus{top:16px}
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:12px 24px;border-radius:99px;font:500 14px/1 var(--font);border:var(--line);cursor:pointer;transition:transform .25s,box-shadow .25s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 28px rgba(139,92,246,.28)}
+.btn-p{background:var(--navy);color:#fff;border-color:var(--navy)}.btn-s{background:#fff;color:var(--navy)}
+.dark .btn-p{background:#fff;color:var(--navy)}.dark .btn-s{background:#1f2937;color:#fff;border:var(--line-d)}
+.btn svg,.ic{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
+/* Nav */
+header{position:sticky;top:0;z-index:50;background:rgba(249,250,251,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px;gap:24px}
+.logo{font-weight:800;letter-spacing:-.03em}
+.links,.nr{display:none;align-items:center;gap:32px}.links{margin-right:auto;margin-left:24px}
+.links a{font-size:14px;font-weight:500;color:var(--ink-muted)}.links a:hover{color:var(--navy)}
+.burger{width:44px;height:44px;background:none;border:0;color:var(--navy);cursor:pointer;display:grid;place-items:center}
+.burger i,.burger i::before,.burger i::after{display:block;width:22px;height:2px;background:currentColor;border-radius:2px;position:relative;transition:transform .3s,background .2s}
+.burger i::before,.burger i::after{content:"";position:absolute;left:0}.burger i::before{top:-7px}.burger i::after{top:7px}
+.burger[aria-expanded=true] i{background:transparent}.burger[aria-expanded=true] i::before{transform:translateY(7px) rotate(45deg)}.burger[aria-expanded=true] i::after{transform:translateY(-7px) rotate(-45deg)}
+.mob{max-height:0;overflow:hidden;transition:max-height .35s}.mob.open{max-height:400px}
+.mob ul{display:grid;gap:4px;padding:8px 0 24px}.mob a{display:flex;align-items:center;min-height:44px;font-weight:500}.mob .btn{color:#fff;margin-top:8px}
+@media(min-width:900px){.links,.nr{display:flex}.burger,.mob{display:none}}
+/* Hero: collage ring around a huge centred title */
+.hero{padding:48px 0 64px;text-align:center}
+.stage{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.stage h1{grid-column:1/-1;order:-1;font-size:clamp(40px,11vw,96px);font-weight:800;text-transform:uppercase;letter-spacing:-.05em;line-height:.92;padding:24px 0;align-self:center}
+.tile{position:relative;aspect-ratio:4/3;border-radius:14px;overflow:hidden;background:var(--g);color:#fff;display:grid;place-items:center;transition:transform .35s}
+.tile:hover{transform:translateY(-4px) rotate(-1deg)}
+.tile svg{width:46%;height:auto;fill:none;stroke:#fff;stroke-width:1.1;stroke-linecap:round;stroke-linejoin:round;opacity:.92}
+.tile::before{content:"";position:absolute;width:70%;aspect-ratio:1;border-radius:50%;background:rgba(255,255,255,.12);right:-18%;top:-26%}
+.tile b{position:absolute;left:10px;bottom:8px;font-size:12px;font-weight:600;background:rgba(11,17,32,.55);padding:2px 10px;border-radius:99px}
+.g1{--g:linear-gradient(135deg,#1d4ed8,#3B82F6)}.g2{--g:linear-gradient(135deg,#3B82F6,#8B5CF6)}.g3{--g:linear-gradient(135deg,#0B1120,#3B82F6)}.g4{--g:linear-gradient(135deg,#8B5CF6,#0B1120)}
+@media(min-width:800px){
+ .stage{grid-template-columns:repeat(5,1fr);gap:16px}.stage h1{grid-area:2/2/3/5;order:0;padding:0}
+ .t1{grid-area:1/2}.t2{grid-area:1/3;transform:translateY(-20px)}.t3{grid-area:1/4}.t4{grid-area:2/1}.t5{grid-area:2/5}.t6{grid-area:3/2}.t7{grid-area:3/3;transform:translateY(20px)}.t8{grid-area:3/4}
+ .t2:hover{transform:translateY(-24px) rotate(-1deg)}.t7:hover{transform:translateY(16px) rotate(-1deg)}}
+.sub{margin-top:48px;font-size:clamp(20px,2.6vw,28px);font-weight:600;letter-spacing:-.02em}
+.pitch{max-width:58ch;margin:16px auto 0;color:var(--ink-muted)}
+.cta{display:flex;flex-direction:column;gap:16px;margin-top:32px;align-items:stretch}@media(min-width:600px){.cta{flex-direction:row;justify-content:center}}
+/* About */
+.two{display:grid;gap:32px}@media(min-width:900px){.two{grid-template-columns:1fr 1.2fr;gap:80px}}
+.bio p+p{margin-top:24px}.bio p{max-width:62ch;color:var(--ink-muted)}.bio p:first-child{color:var(--navy);font-size:20px}
+/* Cards */
+.grid{display:grid;gap:24px;margin-top:48px}@media(min-width:640px){.grid{grid-template-columns:repeat(2,1fr)}}@media(min-width:1024px){.grid.k3{grid-template-columns:repeat(3,1fr)}}
+.card{background:#fff;border:var(--line);border-radius:20px;padding:32px;display:flex;flex-direction:column;gap:16px;transition:transform .3s,border-color .3s,box-shadow .3s}
+.card:hover{transform:translateY(-4px);border-color:rgba(139,92,246,.5);box-shadow:0 16px 40px rgba(139,92,246,.12)}
+.card h3{font-size:20px;font-weight:700;letter-spacing:-.02em;line-height:1.25}.card p{font-size:16px;color:var(--ink-muted)}
+.ico{width:44px;height:44px;border-radius:12px;background:rgba(59,130,246,.1);color:var(--blue);display:grid;place-items:center}.ico svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.lvl{margin-top:auto;display:flex;align-items:center;gap:8px}
+.pill{font-size:12px;font-weight:600;padding:4px 12px;border-radius:99px;background:rgba(139,92,246,.12);color:#6D28D9}
+.dots{display:flex;gap:4px}.dots i{width:8px;height:8px;border-radius:50%;background:rgba(11,17,32,.15)}.dots i.on{background:var(--blue)}
+/* Projects (dark) */
+.dark .card{background:var(--slate);border:var(--line-d)}.dark .card p{color:var(--grey)}
+.dark .card:hover{border-color:rgba(139,92,246,.6);box-shadow:0 0 0 1px rgba(59,130,246,.3),0 16px 48px rgba(139,92,246,.2)}
+.tag{align-self:flex-start;font-size:12px;font-weight:600;color:#93C5FD;background:rgba(59,130,246,.14);padding:4px 12px;border-radius:99px}
+.card h4{font-size:13px;font-weight:600;margin-bottom:4px}.card .btn{margin-top:auto;align-self:flex-start}
+@media(max-width:599px){.card .btn{align-self:stretch}}
+/* Interests */
+.chips{display:flex;flex-wrap:wrap;gap:16px;margin-top:48px}
+.chips li{padding:12px 24px;border-radius:99px;background:#fff;border:var(--line);transition:transform .25s,border-color .25s}.chips li:hover{transform:translateY(-2px);border-color:var(--blue)}
+/* Contact + footer */
+.contact h2{font-size:clamp(40px,9vw,112px);letter-spacing:-.05em}
+.mail{display:inline-block;margin-top:32px;font-size:clamp(18px,3.4vw,32px);font-weight:600;letter-spacing:-.02em;border-bottom:2px solid var(--blue);padding-bottom:4px;word-break:break-all}
+.soc{display:flex;flex-direction:column;gap:16px;margin-top:48px}@media(min-width:700px){.soc{flex-direction:row;flex-wrap:wrap}}
+footer{padding:32px 0;border-top:var(--line-d);font-size:14px}.foot{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px}
+footer a{min-height:44px;display:inline-flex;align-items:center}footer a:hover{color:#fff}
+/* Motion */
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}.rv.show{opacity:1;transform:none}
+.tile{animation:pop .7s both}.t2{animation-delay:.1s}.t3{animation-delay:.2s}.t4{animation-delay:.3s}.t5{animation-delay:.35s}.t6{animation-delay:.4s}.t7{animation-delay:.5s}.t8{animation-delay:.6s}
+@keyframes pop{from{opacity:0;scale:.92}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<!-- Icon sprite (inline SVG, reused for tiles and cards) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="code" viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></symbol>
+<symbol id="db" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></symbol>
+<symbol id="bars" viewBox="0 0 24 24"><path d="M3 21h18M6 21V11M12 21V4M18 21v-7"/></symbol>
+<symbol id="nodes" viewBox="0 0 24 24"><circle cx="5" cy="6" r="2"/><circle cx="5" cy="18" r="2"/><circle cx="19" cy="12" r="2"/><path d="M7 6c6 0 6 6 10 6M7 18c6 0 6-6 10-6"/></symbol>
+<symbol id="spark" viewBox="0 0 24 24"><path d="M12 3l1.8 4.7 4.7 1.8-4.7 1.8L12 16l-1.8-4.7L5.500 9.500l4.700-1.800zM19 15l.8 2.200L22 18l-2.200.8L19 21l-.8-2.200L16 18l2.200-.8z"/></symbol>
+<symbol id="line" viewBox="0 0 24 24"><path d="M3 3v18h18M7 15l4-4 3 3 5-6"/></symbol>
+<symbol id="pie" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3v9h9"/></symbol>
+<symbol id="dots" viewBox="0 0 24 24"><path d="M3 3v18h18"/><circle cx="8" cy="16" r="1"/><circle cx="12" cy="11" r="1"/><circle cx="15" cy="14" r="1"/><circle cx="19" cy="7" r="1"/></symbol>
+<symbol id="in" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 11v5M8 8v.01M12 16v-5M12 13c0-1.700 4-2.400 4 0v3"/></symbol>
+<symbol id="gh" viewBox="0 0 24 24"><path d="M9 19c-4.300 1.400-4.300-2.500-6-3m12 5v-3.500c0-1 .1-1.400-.5-2 2.800-.3 5.500-1.400 5.500-6a4.600 4.600 0 0 0-1.300-3.200 4.200 4.200 0 0 0-.1-3.200s-1.100-.3-3.500 1.300a12 12 0 0 0-6.200 0C6.500 2.800 5.400 3.100 5.400 3.100a4.200 4.200 0 0 0-.1 3.200A4.600 4.600 0 0 0 4 9.500c0 4.600 2.700 5.700 5.500 6-.6.600-.6 1.200-.5 2V21"/></symbol>
+<symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.500 3 14.500 0 18M12 3c-3 3.500-3 14.500 0 18"/></symbol>
+</defs></svg>
+<a class="skip" href="#main">Skip to content</a>
+
+<header><div class="wrap">
+  <nav class="nav" aria-label="Main">
+    <a class="logo" href="#top">Ayushi Srivastava</a>
+    <div class="links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#interests">Interests</a></div>
+    <div class="nr"><a class="links-mail mut" style="font-size:14px;font-weight:500" href="mailto:ayushisrivastava830@gmail.com">Email me</a><a class="btn btn-p" href="#contact">Contact</a></div>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mob"><i></i></button>
+  </nav>
+  <div class="mob" id="mob"><ul><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#projects">Projects</a></li><li><a href="#interests">Interests</a></li><li><a class="btn btn-p" href="#contact">Contact</a></li></ul></div>
+</div></header>
+
+<main id="main">
+<!-- HERO: collage ring of tiles around the title. Tiles are drawn with SVG (no photos); you can swap any tile for a real image later. -->
+<section class="hero" id="top"><div class="wrap">
+  <div class="stage">
+    <div class="tile g1 t1"><svg aria-hidden="true"><use href="#code"/></svg><b>Python</b></div>
+    <div class="tile g2 t2"><svg aria-hidden="true"><use href="#db"/></svg><b>SQL</b></div>
+    <div class="tile g3 t3"><svg aria-hidden="true"><use href="#bars"/></svg><b>Data Analytics</b></div>
+    <div class="tile g4 t4"><svg aria-hidden="true"><use href="#nodes"/></svg><b>Machine Learning</b></div>
+    <h1>Learning Today. Building Tomorrow.</h1>
+    <div class="tile g2 t5"><svg aria-hidden="true"><use href="#spark"/></svg><b>Generative AI</b></div>
+    <div class="tile g3 t6"><svg aria-hidden="true"><use href="#line"/></svg><b>Sales EDA</b></div>
+    <div class="tile g1 t7"><svg aria-hidden="true"><use href="#pie"/></svg><b>Business Insights</b></div>
+    <div class="tile g4 t8"><svg aria-hidden="true"><use href="#dots"/></svg><b>Student Prediction</b></div>
+  </div>
+  <p class="sub">Exploring the World of Data &amp; AI.</p>
+  <p class="pitch">Aspiring Data Analyst | Python &amp; AI/ML Enthusiast. I'm exploring the world of data analytics and AI, building practical projects to solve real-world problems through data.</p>
+  <div class="cta"><a class="btn btn-p" href="#projects">View Projects</a><a class="btn btn-s" href="#contact">Get in touch</a></div>
+</div></section>
+
+<section id="about" aria-labelledby="ah"><div class="wrap two">
+  <h2 id="ah" class="rv">About</h2>
+  <div class="bio rv">
+    <p>Hi! I'm Ayushi, an aspiring Data Analyst with a strong interest in technology, programming, and artificial intelligence.</p>
+    <p>I'm currently building my technical foundation in Python, SQL, Statistics, Data Analytics, and Machine Learning. I believe the best way to learn technology is by applying it, which is why I'm continuously working on hands-on projects and experimenting with real-world datasets.</p>
+    <p>Although I'm at the beginning of my professional journey, I'm passionate about learning, solving problems, and turning theoretical knowledge into practical solutions. My goal is to grow into a skilled data professional who can create meaningful impact through data-driven thinking.</p>
+  </div>
+</div></section>
+
+<section id="skills" style="padding-top:0" aria-labelledby="sh"><div class="wrap">
+  <h2 id="sh" class="rv">Areas of Interest</h2>
+  <p class="mut rv" style="margin-top:16px;max-width:56ch">Currently learning and building practical capabilities in the following areas.</p>
+  <div class="grid k3">
+    <article class="card rv"><div class="ico"><svg aria-hidden="true"><use href="#bars"/></svg></div><h3>Data Analytics</h3><p>Exploring datasets, identifying patterns, performing exploratory data analysis, and communicating insights.</p><div class="lvl"><span class="pill">Practicing</span><span class="dots" role="img" aria-label="Level 2 of 3"><i class="on"></i><i class="on"></i><i></i></span></div></article>
+    <article class="card rv"><div class="ico"><svg aria-hidden="true"><use href="#code"/></svg></div><h3>Python Programming</h3><p>Learning Python fundamentals, data structures, Pandas, NumPy, and data visualization.</p><div class="lvl"><span class="pill">Practicing</span><span class="dots" role="img" aria-label="Level 2 of 3"><i class="on"></i><i class="on"></i><i></i></span></div></article>
+    <article class="card rv"><div class="ico"><svg aria-hidden="true"><use href="#db"/></svg></div><h3>SQL &amp; Database Management</h3><p>Practicing SQL queries, joins, aggregations, subqueries, and database operations.</p><div class="lvl"><span class="pill">Practicing</span><span class="dots" role="img" aria-label="Level 2 of 3"><i class="on"></i><i class="on"></i><i></i></span></div></article>
+    <article class="card rv"><div class="ico"><svg aria-hidden="true"><use href="#nodes"/></svg></div><h3>Machine Learning</h3><p>Exploring supervised and unsupervised learning, model building, and evaluation.</p><div class="lvl"><span class="pill">Learning</span><span class="dots" role="img" aria-label="Level 1 of 3"><i class="on"></i><i></i><i></i></span></div></article>
+    <article class="card rv"><div class="ico"><svg aria-hidden="true"><use href="#spark"/></svg></div><h3>Generative AI</h3><p>Learning about large language models, prompt engineering, and AI-powered applications.</p><div class="lvl"><span class="pill">Learning</span><span class="dots" role="img" aria-label="Level 1 of 3"><i class="on"></i><i></i><i></i></span></div></article>
+  </div>
+</div></section>
+
+<section id="projects" class="dark" aria-labelledby="ph"><div class="wrap">
+  <h2 id="ph" class="rv">Projects &amp; Learning Portfolio</h2>
+  <div class="grid k3">
+    <article class="card rv"><span class="tag">Project 1 · Python</span><h3>Exploratory Data Analysis – Sales Dataset</h3>
+      <div><h4>What I did</h4><p>Used Python, Pandas, and Matplotlib to explore a sample sales dataset, identify trends, and understand customer purchasing patterns.</p></div>
+      <div><h4>Key learning</h4><p>Data cleaning, exploratory data analysis, data visualization, and extracting insights.</p></div>
+      <!-- TODO: replace href="#" and bracketed text with your GitHub project link -->
+      <a class="btn btn-s" href="#">View Project on GitHub: [Add project link]</a></article>
+    <article class="card rv"><span class="tag">Project 2 · SQL</span><h3>SQL Business Insights Project</h3>
+      <div><h4>What I did</h4><p>Practiced SQL queries on a sample business database to analyze revenue, customer activity, and product performance.</p></div>
+      <div><h4>Key learning</h4><p>SQL joins, GROUP BY, aggregate functions, subqueries, and analytical thinking.</p></div>
+      <!-- TODO: replace href="#" and bracketed text with your GitHub project link -->
+      <a class="btn btn-s" href="#">View Project on GitHub: [Add project link]</a></article>
+    <article class="card rv"><span class="tag">Project 3 · Machine Learning</span><h3>Student Performance Prediction</h3>
+      <div><h4>What I did</h4><p>Built a beginner-level machine learning project to explore how different factors influence student performance using a sample dataset.</p></div>
+      <div><h4>Key learning</h4><p>Data preprocessing, feature selection, model training, and model evaluation.</p></div>
+      <!-- TODO: replace href="#" and bracketed text with your GitHub project link -->
+      <a class="btn btn-s" href="#">View Project on GitHub: [Add project link]</a></article>
+  </div>
+</div></section>
+
+<section id="interests" aria-labelledby="ih"><div class="wrap">
+  <h2 id="ih" class="rv">Personal Interests</h2>
+  <ul class="chips rv"><li>Exploring new technologies and tools.</li><li>Solving analytical and logical problems.</li><li>Building small projects to strengthen practical knowledge.</li><li>Learning about artificial intelligence and emerging technologies.</li><li>Sharing my learning journey with the tech community.</li></ul>
+</div></section>
+
+<section id="contact" class="dark contact" aria-labelledby="ch"><div class="wrap">
+  <h2 id="ch" class="rv">Let's connect.</h2>
+  <a class="mail rv" href="mailto:ayushisrivastava830@gmail.com">ayushisrivastava830@gmail.com</a>
+  <!-- TODO: replace each href="#" and bracketed text with your real URL -->
+  <div class="soc rv">
+    <a class="btn btn-s" href="#" aria-label="LinkedIn (add your profile URL)"><svg aria-hidden="true"><use href="#in"/></svg>[Add LinkedIn Profile]</a>
+    <a class="btn btn-s" href="#" aria-label="GitHub (add your profile URL)"><svg aria-hidden="true"><use href="#gh"/></svg>[Add GitHub Profile]</a>
+    <a class="btn btn-s" href="#" aria-label="Portfolio (add your URL)"><svg aria-hidden="true"><use href="#globe"/></svg>[Add Portfolio URL]</a>
+  </div>
+</div></section>
+</main>
+
+<footer class="dark"><div class="wrap foot"><span class="mut">© 2026 Ayushi Srivastava</span><a class="mut" href="#top">Back to top</a></div></footer>
+
+<script>
+/* Mobile menu */
+(function(){var b=document.getElementById('burger'),m=document.getElementById('mob');
+function s(o){m.classList.toggle('open',o);b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Close menu':'Open menu')}
+b.onclick=function(){s(!m.classList.contains('open'))};
+m.onclick=function(e){if(e.target.closest('a'))s(false)};
+document.onkeydown=function(e){if(e.key==='Escape')s(false)};
+addEventListener('resize',function(){if(innerWidth>=900)s(false)})})();
+/* Fade-up on scroll */
+(function(){var els=document.querySelectorAll('.rv');
+if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches){els.forEach(function(e){e.classList.add('show')});return}
+var io=new IntersectionObserver(function(a){a.forEach(function(x){if(x.isIntersecting){x.target.classList.add('show');io.unobserve(x.target)}})},{threshold:.12});
+els.forEach(function(e){io.observe(e)})})();
+</script>
+</body>
+</html>
